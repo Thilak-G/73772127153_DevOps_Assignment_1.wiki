@@ -1,4 +1,4 @@
-**# 1.Illustrate the following GIT operations using local and remote (Github) repositories with the screenshots of your demonstration.**
+#  Illustrate the following GIT operations using local and remote (Github) repositories with the screenshots of your demonstration.
 ## git clone- This command is used to clone the remote repository to local computer.
 ![](https://github.com/Thilak-G/73772127153_DevOps_Assignment_1/blob/main/Git%20Clone.png)
 ## git push - This command is used to push the changes from local to remote repository.
